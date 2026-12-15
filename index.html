@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>深圳市风华正茂国际货运代理有限公司 | UPS/DHL/FedEx国际快递 欧美中东东南亚双清包税到门</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:"Microsoft YaHei","PingFang SC",sans-serif; }
+        :root {
+            --primary:#0b4ea2; --primary-dark:#083d82; --accent:#3d8bfd;
+            --dark:#1d2129; --gray:#4e5969; --light:#f2f6fc; --line:#e5ecf6;
+        }
+        body { color:var(--dark); line-height:1.6;
+            background-color:#e9f1f9;
+            background-image:linear-gradient(180deg,#f5faff 0%,#e7f0f9 100%);
+            background-repeat:repeat;
+            background-size:100% 100%;
+        }
+        body::before {
+            content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+            background:url("assets/FpyBbOvmAonWHvxUwlzcjdkTnXc.png") repeat;
+            background-size:1300px auto;
+            animation:cloudDrift 160s linear infinite;
+        }
+        @keyframes cloudDrift {
+            from { background-position:0 0; }
+            to { background-position:1300px 0; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            body::before { animation:none; }
+        }
+        .container { max-width:1180px; margin:0 auto; padding:0 20px; }
+        img { display:block; max-width:100%; }
+        nav { position:sticky; top:0; z-index:100; background:rgba(255,255,255,.96); backdrop-filter:blur(10px); box-shadow:0 2px 8px rgba(0,0,0,.06); }
+        .nav-content { height:64px; display:flex; align-items:center; justify-content:space-between; }
+        .logo { font-size:18px; font-weight:700; color:var(--primary); line-height:1.25; }
+        .logo small { display:block; font-size:10px; font-weight:400; color:var(--gray); letter-spacing:1.5px; }
+        .nav-links { display:flex; gap:26px; font-size:15px; }
+        .nav-links a { color:var(--dark); text-decoration:none; }
+        .nav-links a:hover { color:var(--primary); }
+        .lang-switch { display:flex; border:1px solid var(--line); border-radius:20px; overflow:hidden; font-size:13px; margin-left:18px; }
+        .lang-switch button { border:0; background:#fff; padding:6px 15px; cursor:pointer; color:var(--gray); font-size:13px; }
+        .lang-switch button.active { background:var(--primary); color:#fff; }
+        @media(max-width:768px){ .nav-links{ display:none; } }
+        .hero { position:relative; padding:100px 0; color:#fff; text-align:center; overflow:hidden;
+            background:linear-gradient(135deg,rgba(8,45,95,.50) 0%,rgba(11,78,162,.55) 100%), url('assets/KS7VbBbaEo93YRxIrBEcDFdunqc.jpg') center/cover no-repeat; }
+        .hero::before { content:""; position:absolute; inset:0; background:none; opacity:0; }
+        .hero .container { position:relative; z-index:1; }
+        .hero .tag { display:inline-block; padding:6px 18px; border:1px solid rgba(255,255,255,.5); border-radius:30px; font-size:13px; letter-spacing:3px; margin-bottom:22px; }
+        .hero h1 { font-size:32px; margin-bottom:12px; font-weight:700; }
+        .hero .slogan { font-size:19px; letter-spacing:5px; color:#d6e4ff; margin-bottom:16px; }
+        .hero p { font-size:16px; color:rgba(255,255,255,.92); max-width:760px; margin:0 auto 32px; }
+        .btn-group { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+        .btn { padding:12px 34px; border-radius:6px; text-decoration:none; font-size:16px; font-weight:500; transition:.3s; display:inline-block; }
+        .btn-primary { background:#fff; color:var(--primary); }
+        .btn-primary:hover { background:#e8f0ff; }
+        .btn-outline { border:1px solid rgba(255,255,255,.8); color:#fff; background:transparent; }
+        .btn-outline:hover { background:rgba(255,255,255,.15); }
+        section { padding:66px 0; }
+        .section-title { text-align:center; font-size:28px; margin-bottom:10px; }
+        .section-sub { text-align:center; color:var(--gray); font-size:15px; margin-bottom:44px; }
+        /* 快递 / 船公司 卡片 */
+        .card-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+        @media(max-width:768px){ .card-grid{ grid-template-columns:1fr; } }
+        .media-card { background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 2px 12px rgba(11,78,162,.08); }
+        .media-card .ph { background:var(--light); }
+        .media-card .ph img { width:100%; height:auto; }
+        .media-card .cap { padding:14px 16px; text-align:center; font-weight:600; color:var(--primary); font-size:16px; }
+        /* 专线 */
+        .line-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+        @media(max-width:900px){ .line-grid{ grid-template-columns:repeat(2,1fr); } }
+        @media(max-width:600px){ .line-grid{ grid-template-columns:1fr; } }
+        .line-card { padding:26px; border-radius:10px; background:#fff; border-top:4px solid var(--primary); box-shadow:0 2px 12px rgba(11,78,162,.08); }
+        .line-card h3 { font-size:19px; color:var(--primary); margin-bottom:10px; }
+        .line-card p { color:var(--gray); font-size:14px; margin-bottom:7px; }
+        /* 瀑布流画廊 */
+        .gallery-group { margin-bottom:40px; }
+        .gallery-group h3 { font-size:19px; color:var(--dark); margin-bottom:16px; padding-left:12px; border-left:4px solid var(--primary); }
+        .masonry { columns:3; column-gap:14px; }
+        .m-item { margin-bottom:14px; break-inside:avoid; }
+        .m-item img { width:100%; border-radius:8px; }
+        @media(max-width:900px){ .masonry{ columns:2; } }
+        @media(max-width:560px){ .masonry{ columns:1; } }
+        /* 简介 */
+        .about { background:transparent; }
+        .about-wrap { max-width:900px; margin:0 auto; text-align:center; }
+        .about-wrap p { color:var(--gray); font-size:16px; line-height:2; margin-bottom:14px; }
+        .about-wrap strong { color:var(--primary); }
+        .about-cake { width:200px; margin:24px auto 0; border-radius:10px; overflow:hidden; }
+        .about-badges { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-top:28px; }
+        .badge { padding:9px 20px; background:#fff; border-radius:30px; color:var(--primary); font-size:14px; font-weight:500; box-shadow:0 2px 8px rgba(0,0,0,.05); }
+        /* 六大理由 */
+        .why-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+        @media(max-width:900px){ .why-grid{ grid-template-columns:repeat(2,1fr); } }
+        @media(max-width:560px){ .why-grid{ grid-template-columns:1fr; } }
+        .why-item { background:#fff; border-radius:10px; padding:24px; display:flex; gap:16px; box-shadow:0 2px 10px rgba(0,0,0,.05); }
+        .why-ico { flex-shrink:0; width:46px; height:46px; border-radius:10px; background:var(--primary); color:#fff; display:flex; align-items:center; justify-content:center; font-size:20px; }
+        .why-item h4 { font-size:16px; margin-bottom:4px; }
+        .why-item p { color:var(--gray); font-size:14px; }
+        /* 荣誉 */
+        .honor-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+        @media(max-width:768px){ .honor-grid{ grid-template-columns:1fr; } }
+        .honor-card { border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 2px 12px rgba(11,78,162,.08); }
+        .honor-card .ph img { width:100%; height:auto; }
+        .honor-card .cap { padding:14px 16px; font-size:14px; color:var(--gray); }
+        .contact { background:linear-gradient(135deg,#083d82,#0b4ea2); color:#fff; }
+        .contact .section-title { color:#fff; }
+        .contact-wrap { max-width:880px; margin:0 auto; }
+        .addr-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px 30px; margin-bottom:30px; }
+        @media(max-width:640px){ .addr-grid{ grid-template-columns:1fr; } }
+        .addr { font-size:15px; padding:12px 16px; background:rgba(255,255,255,.08); border-radius:8px; }
+        .addr b { color:#ffd97a; }
+        .contact-cta { text-align:center; margin-top:26px; }
+        .contact-cta .line { font-size:17px; margin-bottom:14px; }
+        .contact-cta .line span { color:#ffd97a; }
+        footer { background:#062c5e; color:rgba(255,255,255,.75); text-align:center; padding:26px 0; font-size:14px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container nav-content">
+            <div class="logo" data-en="FENGHUA ZHENMAO CARGO LOGISTICS<small>INTERNATIONAL FREIGHT FORWARDER SINCE 2006</small>">风华正茂国际物流<small>FENGHUA ZHENMAO CARGO LOGISTICS</small></div>
+            <div class="nav-links">
+                <a href="#express" data-en="Express Couriers">国际快递</a>
+                <a href="#lines" data-en="Main Services">主营专线</a>
+                <a href="#gallery" data-en="Gallery">实景展示</a>
+                <a href="#why" data-en="Why Us">我们的优势</a>
+                <a href="#contact" data-en="Contact">联系我们</a>
+            </div>
+            <div class="lang-switch">
+                <button id="langZh" onclick="setLang(false)">中</button>
+                <button id="langEn" class="active" onclick="setLang(true)">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <span class="tag" data-en="Licensed National Freight Forwarder · 20 Years in Logistics">国家一级货运代理企业 · 专注物流20年</span>
+            <h1 data-en="FENGHUA ZHENMAO CARGO LOGISTICS">深圳市风华正茂国际货运代理有限公司</h1>
+            <div class="slogan" data-en="Innovation · Efficiency · Service · Quality">创新 · 高效 · 服务 · 品质</div>
+            <p data-en="UPS / DHL / FedEx / EMS express; door-to-door DDP to Europe, America, the Middle East and Southeast Asia; air &amp; sea freight and Amazon FBA air/sea delivery; serving 260+ countries and regions worldwide.">UPS / DHL / FedEx / EMS 国际快递，欧美、中东、东南亚双清包税到门，空运海运、亚马逊空派海派全覆盖，服务全球260多个国家和地区。</p>
+            <div class="btn-group">
+                <a href="#contact" class="btn btn-primary" data-en="Get a Quote">立即询价</a>
+                <a href="#lines" class="btn btn-outline" data-en="View Services">查看专线</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 公司简介 -->
+    <section class="about">
+        <div class="container about-wrap">
+            <h2 class="section-title" data-en="About Us">公司简介</h2>
+            <p data-en="Shenzhen Fenghua Zhenmao International Freight Forwarding Co., Ltd. was established in <strong>August 2006</strong>. We specialize in UPS, DHL, FedEx, EMS express, air &amp; sea freight, Amazon FBA air/sea DDP lines and exports to Hong Kong, Macau and Taiwan. Covering <strong>260+ countries and regions</strong>, we are a national first-class freight forwarder approved by the Ministry of Commerce (License MOFCOM19779).">深圳市风华正茂国际货运代理有限公司成立于<strong>2006年8月</strong>，主营 UPS、DHL、FedEx、EMS 等国际快递，空运、海运、亚马逊空派/海派双清包税到门专线、港澳台出口等业务。服务覆盖全球<strong>260多个国家和地区</strong>，是经国家商务部批准的国家一级货运代理企业（批准文号：MOFCOM19779）。</p>
+            <p data-en="Guided by respect, innovation, dedication and integrity, we deliver every shipment quickly, accurately and safely. In September 2025 we co-founded the Logistics Committee of the Guangxi Chamber of Commerce in Guangdong; General Manager Zhou Hailin serves as Executive Chairman.">公司秉承「尊重、创新、奉献、诚信」的经营理念，以优质服务为宗旨，珍惜客户的每一次委托，快速、准确、安全地将货物送达收件人手中。2025年9月成立广东省广西商会物流专业委员会，公司总经理周海林担任执行会长。</p>
+            <div class="about-badges">
+                <span class="badge" data-en="Founded 2006 · 20 Years">成立于2006年 · 20年经验</span>
+                <span class="badge" data-en="260+ Countries &amp; Regions">覆盖260+国家地区</span>
+                <span class="badge" data-en="First-Class Agent MOFCOM19779">一级代理 MOFCOM19779</span>
+                <span class="badge" data-en="Own US Overseas Warehouse">自有美国海外仓</span>
+            </div>
+        </div>
+    </section>
+
+<!-- 主营专线 -->
+    <section id="lines">
+        <div class="container">
+            <h2 class="section-title" data-en="Main Services">主营专线</h2>
+            <p class="section-sub" data-en="DDP door-to-door · All-in price, no hidden fees · Air / Sea / Rail options">双清包税到门 · 一口价无隐形消费 · 空运 / 海运 / 铁路多式可选</p>
+            <div class="line-grid">
+                <div class="line-card"><h3 data-en="Express Courier">国际快递</h3><p data-en="Agent for UPS / DHL / FedEx / EMS to 260+ countries.">代理 UPS / DHL / FedEx / EMS，全球260+国家地区。</p><p data-en="Door-to-door; batteries and oversized items accepted.">门到门服务，可接带电产品、超大件。</p><p data-en="Same-day pickup, warehouse entry and waybill; Europe/US in as fast as 2 days.">当天收货当天入仓出单号，欧美快至2天签收。</p></div>
+                <div class="line-card"><h3 data-en="US Line">美国专线</h3><p data-en="DDP door-to-door, all-in price, no extra charges.">双清包税到门，一口价，中途无任何附加费。</p><p data-en="Air+last-mile or Sea+last-mile; oversized items accepted.">空运+派送 / 海运+派送，可接超大件。</p><p data-en="Own US warehouse; local courier or truck delivery; dropshipping supported.">自有美国海外仓，本土快递或卡车派送，支持一件代发。</p></div>
+                <div class="line-card"><h3 data-en="Canada Line">加拿大专线</h3><p data-en="DDP door-to-door by air or sea.">双清包税到门，空运、海运两种方式可选。</p><p data-en="Own overseas warehouse, fast customs clearance.">自有海外仓，清关快捷。</p><p data-en="Oversized items by truck or warehouse pickup.">大件物品可卡派服务或海外仓自提。</p></div>
+                <div class="line-card"><h3 data-en="Europe Line">欧洲专线</h3><p data-en="DDP door-to-door by air, sea or rail.">双清包税到门，空运、海运、铁路多种运输方式。</p><p data-en="Strong customs clearance, real-time transit tracking.">清关能力强，实时把控转运每一个环节。</p></div>
+                <div class="line-card"><h3 data-en="SE Asia Line">东南亚专线</h3><p data-en="Covering Japan, Philippines, Singapore, Malaysia, Thailand, Taiwan, Indonesia, Myanmar, Pakistan, Kazakhstan, Cambodia, Vietnam, etc.">覆盖日本、菲律宾、新加坡、马来西亚、泰国、台湾、印尼、缅甸、巴基斯坦、哈萨克斯坦、柬埔寨、越南等。</p><p data-en="DDP by air, sea or road.">双清包税到门，空运、海运、陆运多渠道可选。</p></div>
+                <div class="line-card"><h3 data-en="Middle East Line">中东专线</h3><p data-en="DDP by air/sea to UAE and Saudi Arabia.">双清包税到门，空运、海运至阿联酋、沙特。</p><p data-en="Own overseas warehouse, fast clearance, express-level transit.">自有海外仓，清关快捷，时效堪比国际快递。</p></div>
+            </div>
+        </div>
+    </section>
+
+<!-- 为什么选择我们 -->
+    <section id="why">
+        <div class="container">
+            <h2 class="section-title" data-en="Why Choose Us">为什么选择我们</h2>
+            <p class="section-sub" data-en="Six advantages for every shipment">六大优势，让每一票货都安心</p>
+            <div class="why-grid">
+                <div class="why-item"><div class="why-ico">⏱</div><div><h4 data-en="Express: Same-day Waybill">国际快递 当天出单号</h4><p data-en="Pickup, warehouse entry and waybill all on the same day; no backlog.">当天收货当天入仓当天出单号，从不压货。</p></div></div>
+                <div class="why-item"><div class="why-ico">🏅</div><div><h4 data-en="20 Years in Logistics">专注物流20年</h4><p data-en="Established 2006, national first-class forwarder, rich experience.">2006年成立，国家一级货运代理，经验丰富。</p></div></div>
+                <div class="why-item"><div class="why-ico">📦</div><div><h4 data-en="DDP Door-to-Door">双清包税到门</h4><p data-en="Export declaration, import clearance and duties all included.">出口报关 + 进口清关 + 关税全包。</p></div></div>
+                <div class="why-item"><div class="why-ico">💳</div><div><h4 data-en="Easy Payment">付款方便</h4><p data-en="HK/US foreign-currency accounts; credit card, WeChat, Alipay; free invoices.">香港 / 美国外币账号，支持信用卡、微信、支付宝，免费开票。</p></div></div>
+                <div class="why-item"><div class="why-ico">🌍</div><div><h4 data-en="Worldwide Coverage">服务覆盖全球</h4><p data-en="Reaching 260+ countries and regions worldwide.">260多个国家和地区，全球可达。</p></div></div>
+                <div class="why-item"><div class="why-ico">🚚</div><div><h4 data-en="US Dropshipping">美国一件代发</h4><p data-en="Direct dispatch from our US warehouse, starting from one piece.">海外仓本地直发，一件起发。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+<!-- 三大国际快递 -->
+    <section id="express">
+        <div class="container">
+            <h2 class="section-title" data-en="Top 3 Express Couriers">三大国际快递</h2>
+            <p class="section-sub" data-en="Direct channel agents · Same-day waybill · Global door-to-door">一手渠道代理 · 当天出单号 · 全球门到门</p>
+            <div class="card-grid">
+                <div class="media-card"><div class="ph"><img src="assets/NNzJbrgNBoI1utxvYM0cH8SWnWb.jpg" alt="FedEx Express"></div><div class="cap" data-en="FedEx Express">FedEx 联邦快递</div></div>
+                <div class="media-card"><div class="ph"><img src="assets/GvrrbCX1do5WksxKiFkcgwgzndf.jpg" alt="UPS Express"></div><div class="cap" data-en="UPS">UPS 联合包裹</div></div>
+                <div class="media-card"><div class="ph"><img src="assets/Z7gibOHsko6Kkyx5fAmcB1IHnFc.jpg" alt="DHL Express"></div><div class="cap" data-en="DHL">DHL 敦豪快递</div></div>
+            </div>
+        </div>
+    </section>
+
+<!-- 合作船公司 -->
+    <section id="carriers">
+        <div class="container">
+            <h2 class="section-title" data-en="Partner Carriers">合作船公司</h2>
+            <p class="section-sub" data-en="Direct contracts with major lines · Stable space · Direct ocean service">多家船公司直签渠道 · 舱位稳定 · 海运直达</p>
+            <div class="card-grid">
+                <div class="media-card"><div class="ph"><img src="assets/Icw8b76zioBzxjxI4lOcFSNAnFf.jpg" alt="合德海运"></div><div class="cap" data-en="HEDE SHIPPING">合德海运 HEDE SHIPPING</div></div>
+                <div class="media-card"><div class="ph"><img src="assets/OyPAbKfPJo1lWbxRTPKcksSWnoc.jpg" alt="Gold Star Line"></div><div class="cap" data-en="GOLD STAR LINE">GOLD STAR LINE</div></div>
+                <div class="media-card"><div class="ph"><img src="assets/MlX5b902eo0Gp7x0GnbcOhqHnNf.jpg" alt="ZIM 以星"></div><div class="cap" data-en="ZIM">The Factor · ZIM 以星</div></div>
+                <div class="media-card"><div class="ph"><img src="assets/MS3dbSvVmoWZcixT8J1ca6Fln2I.jpg" alt="万海航运"></div><div class="cap" data-en="WAN HAI">万海航运 WAN HAI</div></div>
+                <div class="media-card"><div class="ph"><img src="assets/RYigb90Qxo2FtYx1wbMcQ7rUn1d.jpg" alt="长荣海运"></div><div class="cap" data-en="EVERGREEN">长荣 EVERGREEN</div></div>
+                <div class="media-card"><div class="ph"><img src="assets/MKBLbLKXNowZihxZ3c8cHspNnvg.jpg" alt="美森轮船"></div><div class="cap" data-en="Matson">美森 Matson</div></div>
+                <div class="media-card"><div class="ph"><img src="assets/BjoHbWhlkoYyStx8G1JcOQghnOe.jpg" alt="MSC 地中海航运"></div><div class="cap" data-en="MSC">MSC 地中海航运</div></div>
+            </div>
+        </div>
+    </section>
+
+<!-- 实景展示 -->
+    <section id="gallery">
+        <div class="container">
+            <h2 class="section-title" data-en="Our Operations">实景展示</h2>
+            <p class="section-sub" data-en="On-site · Domestic warehouse · US overseas warehouse · Office, real and visible">操作现场 · 国内仓储 · 美国海外仓 · 公司环境，真实可见</p>
+
+            <div class="gallery-group">
+                <h3 data-en="Operations · Loading, Palletizing & Container Stuffing">操作现场 · 装卸打托装柜</h3>
+                <div class="masonry">
+                    <div class="m-item"><img src="assets/IIztbrgGzoEaO0xhXJycsPUPn1z.jpg" alt="叉车打托装车"></div>
+                    <div class="m-item"><img src="assets/KeRTb1BZpoB2qkx4oPdcLjbZnOd.jpg" alt="叉车装柜"></div>
+                    <div class="m-item"><img src="assets/IJThb6M9voMhzhxFBlmcL8wUn3e.jpg" alt="整车码货"></div>
+                    <div class="m-item"><img src="assets/WXEIbcHbDo74SuxTuXYc8jfQnXg.jpg" alt="档口卸货"></div>
+                    <div class="m-item"><img src="assets/Q3Okb6TImoAbCaxvo39cPIf1nVg.jpg" alt="托盘装柜"></div>
+                </div>
+            </div>
+
+            <div class="gallery-group">
+                <h3 data-en="Domestic Storage & Packaging">国内仓储与包装</h3>
+                <div class="masonry">
+                    <div class="m-item"><img src="assets/EjPNbkc7xoB3SQxUw6FcKnETnTf.jpg" alt="国内仓库全景"></div>
+                    <div class="m-item"><img src="assets/AXCYbexS9ojLtWxb70pctYKWnAc.jpg" alt="易碎品打木架"></div>
+                    <div class="m-item"><img src="assets/O0IYbUe5yoFnSKxoNpicOJ0OnHh.jpg" alt="大件打木柜"></div>
+                    <div class="m-item"><img src="assets/GjW5bOwMNo7zXNxd3u4cJGNJnkb.jpg" alt="夜间备货托盘"></div>
+                    <div class="m-item"><img src="assets/Bmq4bPglyoRqGnxlZIycuYt5nNh.jpg" alt="路边打木架待发"></div>
+                </div>
+            </div>
+
+            <div class="gallery-group">
+                <h3 data-en="US Overseas Warehouse">美国海外仓实拍</h3>
+                <div class="masonry">
+                    <div class="m-item"><img src="assets/APuZbn8AxonfpGxoBfLcSyt3n6c.jpg" alt="海外仓托盘货架"></div>
+                    <div class="m-item"><img src="assets/BQLYbUS4AoPqmYxWCm1cKuRvnkb.jpg" alt="海外仓全景"></div>
+                    <div class="m-item"><img src="assets/XI5VbF9tkoRbNXx0nyhcpSt7nNb.jpg" alt="海外仓大件存放"></div>
+                    <div class="m-item"><img src="assets/RUfRbLj6Qo7PhHxmugRcZzvEnmg.jpg" alt="海外仓出库打包"></div>
+                </div>
+            </div>
+
+            <div class="gallery-group">
+                <h3 data-en="Office & Facilities">公司环境</h3>
+                <div class="masonry">
+                    <div class="m-item"><img src="assets/OYHTbsPgfokFpvxP4wFcqHzHnth.jpg" alt="公司品牌墙"></div>
+                    <div class="m-item"><img src="assets/AhQdbcJ2ioeaf0xC7uScS9f3nBd.jpg" alt="会客接待区"></div>
+                    <div class="m-item"><img src="assets/EFvHbuoYBoibMCxA6NncepASnec.jpg" alt="经理办公室"></div>
+                    <div class="m-item"><img src="assets/GVk1b3HSBowAkFxjnQVcDexrnqf.jpg" alt="客服团队"></div>
+                    <div class="m-item"><img src="assets/DBzfbGSqDowMYaxg2zBcuSv7n9g.jpg" alt="公司形象墙与礼品陈列"></div>
+                </div>
+            </div>
+
+            <div class="gallery-group">
+                <h3 data-en="20th Anniversary Celebration">公司20周年庆典</h3>
+                <div class="masonry">
+                    <div class="m-item"><img src="assets/Yg7WbMumPoNGA7xtDoscSaL6ncd.jpg" alt="20周年纪念蛋糕"></div>
+                    <div class="m-item"><img src="assets/U6t0bg2d3oqviBxpACZcKwnxnog.jpg" alt="周年庆典布置"></div>
+                    <div class="m-item"><img src="assets/FzIzbTisRoAfYwxiFcocPbwmnUe.jpg" alt="庆典现场"></div>
+                    <div class="m-item"><img src="assets/XSTBbb3xCoeDeTxKtB9cKccInqg.jpg" alt="庆典甜品台"></div>
+                    <div class="m-item"><img src="assets/C6ySb68j0o5OfhxVHxvcz0HBnEg.jpg" alt="团队分享甜品"></div>
+                    <div class="m-item"><img src="assets/Cd5ubPrOkoaAOPxvnAQcsOQ8n6d.jpg" alt="庆典茶点"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 行业荣誉 -->
+    <section>
+        <div class="container">
+            <h2 class="section-title" data-en="Honors & Partnerships">行业荣誉与合作</h2>
+            <p class="section-sub" data-en="School-enterprise cooperation · Chamber roles · Industry exchange">校企合作 · 商会任职 · 行业交流</p>
+            <div class="honor-grid">
+                <div class="honor-card"><div class="ph"><img src="assets/E5OLb9RuTo40W0xodw9c2zDenDc.jpg" alt="产教融合校企合作签约"></div><div class="cap" data-en="Industry-Education Partnership: signed with the School of Economics &amp; Trade, Guangxi Vocational Normal University">产教融合 · 与广西职业师范学院经济与贸易学院校企合作签约</div></div>
+                <div class="honor-card"><div class="ph"><img src="assets/DPQvbu1SWocHJqxcZefcUEA7ndd.jpg" alt="商会周年盛典演讲"></div><div class="cap" data-en="Guangxi Chamber Logistics Committee Annual Gala · GM invited keynote speech">广东省广西商会物流专委会周年盛典 · 总经理受邀演讲</div></div>
+                <div class="honor-card"><div class="ph"><img src="assets/N5jdbrhSVoZhBJxaRuIcCRH3nlb.jpg" alt="商会物流专委会合影"></div><div class="cap" data-en="Members gathering, Guangxi Chamber Logistics Committee">广东省广西商会物流专业委员会成员交流合影</div></div>
+                <div class="honor-card"><div class="ph"><img src="assets/K8USbfHlOoay3QxTXFjcSl2Unyh.jpg" alt="三月三湾区嘉年华主持"></div><div class="cap" data-en="Guangxi March 3rd · Bay Area Carnival guest hosting">广西三月三 · 湾区嘉年华活动受邀主持分享</div></div>
+                <div class="honor-card"><div class="ph"><img src="assets/Pz9abkGQuo5oqkxLIgJcRSKunhb.jpg" alt="北海商会年会合影"></div><div class="cap" data-en="Guangxi Beihai Chamber 2025 Annual Meeting">广东省广西北海商会2025年会交流合影</div></div>
+                <div class="honor-card"><div class="ph"><img src="assets/AiTqbbz9motkP8xgvNscQaDEnQY.jpg" alt="商会座谈交流"></div><div class="cap" data-en="Chamber member company visit &amp; discussion">商会会员企业走访座谈交流</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="contact">
+        <div class="container contact-wrap">
+            <h2 class="section-title" data-en="Contact Us · Get a Quote">联系我们 · 立即询价</h2>
+            <div class="addr-grid">
+                <div class="addr" data-en="<b>Shenzhen HQ:</b> 172-180 Huai De Li Xin South Road, Fuyong, Bao'an, Shenzhen"><b>深圳总公司：</b>宝安区福永街道怀德立新南路172-180号</div>
+                <div class="addr" data-en="<b>Guangxi Branch:</b> Bldg 10, Wanchang Oriental Paris, Jinyu Road, Yulin (opposite Wanda)"><b>广西分公司：</b>玉林市金玉路万昌东方巴黎10栋（万达对面）</div>
+                <div class="addr" data-en="<b>Nanning Branch:</b> Full 8th Floor, No.611 Yinhai Ave, Liangqing District, Nanning"><b>南宁分公司：</b>南宁市良庆区银海大道611号8楼整层</div>
+                <div class="addr" data-en="<b>Guangzhou Warehouse:</b> Unit 102, 1F Bldg 9 West, Tongda Creative Park, Kengtou South Road, Hebian, Baiyun"><b>广州仓库：</b>白云区鹤边坑头南路通达创意园西区9号楼首层102号</div>
+                <div class="addr" data-en="<b>Yiwu Warehouse:</b> Rm 319, Bldg 3, Beixiazhu Freight Market, Yiwu"><b>义乌仓库：</b>义乌北下朱货运市场3栋319号</div>
+                <div class="addr" data-en="<b>Shenzhen Fuyong Warehouse:</b> 1F, Tower B, Bldg E, Zone 5, Gang Huaxing Ind. Park, 118 Yongfu Road, Qiaotou, Fuyong"><b>深圳福永仓库：</b>福永街道桥头永福路118号港华兴工业区五区E栋B座首层</div>
+                <div class="addr" style="grid-column:1/-1;" data-en="<b>US Warehouse:</b> 1506 Shoemaker Ave, Dock #7, Santa Fe Springs, CA 90670"><b>美国仓库：</b>1506 Shoemaker Ave, Dock #7, Santa Fe Springs, CA 90670</div>
+            </div>
+            <div class="contact-cta">
+                <div class="line" data-en="Tel: <span>+86 19148419143</span>　WeChat: <span>19148419143</span>　WhatsApp: <span>To be added</span>">电话：<span>+86 19148419143</span>　微信：<span>19148419143</span>　WhatsApp：<span>【待补充】</span></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p data-en="© 2026 Shenzhen Fenghua Zhenmao International Freight Forwarding Co., Ltd. All rights reserved · License MOFCOM19779">© 2026 深圳市风华正茂国际货运代理有限公司 版权所有 · 批准文号：MOFCOM19779</p>
+        </div>
+    </footer>
+    <script>
+    function setLang(en){
+        document.querySelectorAll('[data-en]').forEach(function(el){
+            if(el.dataset.zh===undefined) el.dataset.zh=el.innerHTML;
+            el.innerHTML = en ? el.dataset.en : el.dataset.zh;
+        });
+        document.getElementById('langZh').classList.toggle('active',!en);
+        document.getElementById('langEn').classList.toggle('active',en);
+        document.documentElement.lang = en ? 'en' : 'zh-CN';
+        document.title = en ? 'FENGHUA ZHENMAO CARGO LOGISTICS | UPS/DHL/FedEx Express, DDP to EU/US/Middle East/SEA' : '深圳市风华正茂国际货运代理有限公司 | UPS/DHL/FedEx国际快递 欧美中东东南亚双清包税到门';
+        try{ localStorage.setItem('fhzm_lang', en?'en':'zh'); }catch(e){}
+    }
+    try{ if(localStorage.getItem('fhzm_lang')!=='zh') setLang(true); }catch(e){}
+    </script>
+</body>
+</html>
